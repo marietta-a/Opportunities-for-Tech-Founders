@@ -18,6 +18,12 @@ These are world-renowned programs known for their extensive networks, deep mento
 | [Antler](https://www.antler.co/) | Pre-seed funding for equity | Multiple cohorts globally | Individuals & early-stage teams | Global (various cities) |
 | [Plug and Play](https://www.plugandplaytechcenter.com/) | Investment & corporate partnerships | Rolling programs | Varies by industry vertical | Silicon Valley & Global |
 
+## Builder Programs
+
+| Name | Key Offering / Prize | Timeline / Deadlines | Eligibility / Focus | Location |
+|------|----------------------|----------------------|----------------------|----------|
+| [Creditable](https://creditable.vc/apply) | Funded $200/month AI plan and builder network for selected applicants under a separate 7% equity agreement | Applications open | Ideas and projects at any stage, deck optional | Worldwide / Remote |
+
 ## 🏆 Awards, Grants & Pitch Competitions
 
 Opportunities offering non-dilutive funding, prize money, and significant media exposure.
